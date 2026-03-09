@@ -1,0 +1,153 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+body{
+font-family: Arial, sans-serif;
+background:#fff;
+color:#0f1111;
+display:flex;
+flex-direction:column;
+min-height:100vh;
+}
+
+.header{
+background:#fff;
+border-bottom:1px solid #ddd;
+display:flex;
+justify-content:center;
+padding:12px 0;
+}
+
+.logo{
+text-decoration:none;
+display:flex;
+flex-direction:column;
+align-items:center;
+}
+
+.logo-text{
+font-size:34px;
+font-weight:700;
+letter-spacing:-1px;
+color:#0f1111;
+}
+
+.logo-arrow{
+width:90px;
+margin-top:-4px;
+}
+
+.main{
+flex:1;
+display:flex;
+justify-content:center;
+padding:30px;
+}
+
+.card{
+width:100%;
+max-width:350px;
+border:1px solid #ddd;
+border-radius:8px;
+padding:28px;
+}
+
+.card h1{
+font-size:28px;
+font-weight:400;
+margin-bottom:20px;
+}
+
+.heading-wrapper {
+  text-align: center;  /* center content inside the wrapper */
+  margin-bottom: 20px;
+}
+
+.heading-wrapper h1 {
+  margin-bottom: 10px; /* space between heading and image */
+}
+
+.heading-wrapper .heading-bg {
+  display: block;       /* makes it behave like a block element */
+  margin: 0 auto;       /* centers the image horizontally */
+  width:300px;         /* set your desired width */
+  height: auto;         /* maintain aspect ratio */
+  opacity: 1;           /* fully visible */
+}
+
+.card label{
+font-size:13px;
+font-weight:700;
+margin-top:10px;
+display:block;
+}
+
+.card input{
+width:100%;
+height:40px;
+border:1px solid #888;
+border-radius:4px;
+padding:8px;
+margin-top:5px;
+}
+
+.btn-continue{
+width:100%;
+margin-top:16px;
+padding:9px;
+background:linear-gradient(#f7dfa5,#f0c14b);
+border:1px solid #a88734;
+border-radius:4px;
+font-weight:600;
+cursor:pointer;
+}
+
+.btn-continue:hover{
+background:linear-gradient(#f5d78e,#eeb933);
+}
+
+.terms{
+font-size:12px;
+margin-top:15px;
+color:#555;
+}
+
+.help-link{
+display:inline-block;
+margin-top:12px;
+font-size:13px;
+color:#007185;
+}
+
+.divider{
+margin:20px 0;
+border-top:1px solid #eee;
+}
+
+footer{
+background:#f3f3f3;
+border-top:1px solid #ddd;
+text-align:center;
+padding:15px;
+}
+
+.footer-links{
+display:flex;
+justify-content:center;
+gap:20px;
+margin-bottom:8px;
+}
+
+.footer-links a{
+font-size:12px;
+color:#007185;
+text-decoration:none;
+}
+
+.footer-copy{
+font-size:12px;
+color:#555;
+}
