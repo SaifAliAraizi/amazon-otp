@@ -151,3 +151,219 @@ text-decoration:none;
 font-size:12px;
 color:#555;
 }
+
+
+
+
+
+
+
+/* OTP Page Specific Styles */
+.otp-page {
+    margin: 0;
+    padding: 0;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    background-color: #ffffff;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Header */
+.wa-header {
+    text-align: center;
+    padding: 20px;
+    border-bottom: 1px solid #e9edef;
+    background-color: #ffffff;
+}
+
+.wa-header h1 {
+    margin: 0;
+    font-size: 28px;
+    font-weight: 700;
+    color: #111b21;
+    letter-spacing: -0.5px;
+}
+
+/* Main Container */
+.otp-container {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    padding: 40px 20px;
+    background-color: #ffffff;
+}
+
+/* Card */
+.otp-card {
+    background: #ffffff;
+    border: 1px solid #e9edef;
+    border-radius: 8px;
+    padding: 40px 30px;
+    width: 100%;
+    max-width: 360px;
+    text-align: center;
+    box-shadow: 0 1px 2px rgba(0,0,0,0.05);
+}
+
+.otp-title {
+    font-size: 20px;
+    font-weight: 500;
+    color: #111b21;
+    margin-bottom: 8px;
+    margin-top: 0;
+}
+
+.otp-subtitle {
+    font-size: 14px;
+    color: #667781;
+    margin-bottom: 24px;
+    line-height: 1.4;
+}
+
+/* OTP Inputs */
+.otp-input-group {
+    display: flex;
+    justify-content: center;
+    gap: 8px;
+    margin-bottom: 24px;
+}
+
+.otp-digit {
+    width: 42px;
+    height: 42px;
+    border: 1px solid #8696a0;
+    border-radius: 4px;
+    text-align: center;
+    font-size: 18px;
+    font-weight: 500;
+    color: #111b21;
+    background-color: #ffffff;
+    outline: none;
+    transition: all 0.2s ease;
+    padding: 0;
+}
+
+.otp-digit:focus {
+    border-color: #00a884;
+    box-shadow: 0 0 0 2px rgba(0, 168, 132, 0.1);
+    background-color: #ffffff;
+}
+
+.otp-digit.filled {
+    background-color: #f0f2f5;
+    border-color: #00a884;
+}
+
+/* Continue Button - Golden gradient like the image */
+.continue-btn {
+    width: 100%;
+    padding: 12px 16px;
+    background: linear-gradient(to bottom, #f7d794, #e6b85a);
+    border: 1px solid #9c7e31;
+    border-radius: 4px;
+    color: #111b21;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.2s;
+    margin-top: 8px;
+}
+
+.continue-btn:hover {
+    background: linear-gradient(to bottom, #f5d076, #e4b34d);
+}
+
+.continue-btn:active {
+    background: #e6b85a;
+    box-shadow: inset 0 1px 3px rgba(0,0,0,0.2);
+    transform: translateY(1px);
+}
+
+/* Resend Link */
+.resend-text {
+    margin-top: 20px;
+    font-size: 13px;
+    color: #667781;
+}
+
+.resend-link {
+    color: #027eb5;
+    text-decoration: none;
+    cursor: pointer;
+    font-weight: 500;
+}
+
+.resend-link:hover {
+    text-decoration: underline;
+    color: #014f73;
+}
+
+.resend-link.disabled {
+    color: #8696a0;
+    cursor: not-allowed;
+    text-decoration: none;
+}
+
+/* Footer */
+.wa-footer {
+    background-color: #f0f2f5;
+    padding: 24px;
+    text-align: center;
+    margin-top: auto;
+    border-top: 1px solid #e9edef;
+}
+
+.footer-links {
+    margin-bottom: 8px;
+}
+
+.footer-links a {
+    color: #027eb5;
+    text-decoration: none;
+    font-size: 13px;
+    margin: 0 12px;
+}
+
+.footer-links a:hover {
+    text-decoration: underline;
+}
+
+.copyright {
+    font-size: 12px;
+    color: #667781;
+    margin: 0;
+}
+
+/* Error Message */
+.otp-error {
+    color: #ea0038;
+    font-size: 13px;
+    margin-top: 8px;
+    display: none;
+}
+
+.otp-error.show {
+    display: block;
+}
+
+/* Responsive */
+@media (max-width: 480px) {
+    .otp-card {
+        border: none;
+        box-shadow: none;
+        padding: 20px;
+        max-width: 100%;
+    }
+    
+    .otp-digit {
+        width: 40px;
+        height: 40px;
+        font-size: 16px;
+    }
+    
+    .wa-header h1 {
+        font-size: 24px;
+    }
+}

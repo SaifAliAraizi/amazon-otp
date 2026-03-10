@@ -80,6 +80,10 @@ DATABASES = {
     'default': {
         'ENGINE': 'django.db.backends.sqlite3',
         'NAME': BASE_DIR / 'db.sqlite3',
+        'OPTIONS': {
+            'timeout': 30,
+            'isolation_level': None,
+        },
     }
 }
 
@@ -102,6 +106,19 @@ AUTH_PASSWORD_VALIDATORS = [
     },
 ]
 
+
+# ✅ Fix Ngrok CSRF Error for Django 5.1+
+# Using '*' with schemes is the most flexible way for development tunnels
+CSRF_TRUSTED_ORIGINS = [
+    'https://*.ngrok-free.app', 
+    'https://*.ngrok-free.dev',
+    'http://127.0.0.1',
+    'http://localhost'
+]
+# Ensure session cookies work across the tunnel
+SESSION_COOKIE_SAMESITE = 'Lax'
+CSRF_COOKIE_SAMESITE = 'Lax'
+SECURE_CROSS_ORIGIN_OPENER_POLICY = None
 
 # Internationalization
 # https://docs.djangoproject.com/en/5.1/topics/i18n/
